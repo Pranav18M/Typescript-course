@@ -1,0 +1,5 @@
+import "./01_variables";
+import "./02_functions";
+import "./03_arrays_objects";
+import "./04_interfaces";
+import "./05_classes";
